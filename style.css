@@ -13,7 +13,9 @@ body {
     height: 100vh; /* Make the container full viewport height */
 }
 
-
+#image-container {
+    height: 3000px;
+    }
 
 #question {
     font-family: 'Sacramento', cursive; /* Apply Sacramento font to the question */
@@ -33,4 +35,5 @@ button {
     color: white; /* Set text color to white */
     border: none; /* Remove button border */
     cursor: pointer; /* Set cursor to pointer on hover */
+
 }
